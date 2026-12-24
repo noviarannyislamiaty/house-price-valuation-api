@@ -1,0 +1,685 @@
+{
+  "health": {
+    "status": "ok",
+    "model_loaded": true,
+    "model_version": "1.0.0",
+    "trained_rows": 4000,
+    "holdout_mape": 8.597554719766695,
+    "interval_level": 0.8
+  },
+  "valuations": {
+    "A_riverside_townhouse": {
+      "estimate": 307131.0,
+      "lower": 262847.0,
+      "upper": 336994.0,
+      "interval_level": 0.8,
+      "price_per_m2": 2559.42,
+      "currency": "USD",
+      "drivers": [
+        {
+          "feature": "location",
+          "effect": -31885.0
+        },
+        {
+          "feature": "year_built",
+          "effect": 25384.0
+        },
+        {
+          "feature": "property_type",
+          "effect": 13994.0
+        },
+        {
+          "feature": "size_m2",
+          "effect": 11304.0
+        },
+        {
+          "feature": "neighborhood",
+          "effect": 0.0
+        },
+        {
+          "feature": "bedrooms",
+          "effect": 0.0
+        },
+        {
+          "feature": "bathrooms",
+          "effect": 0.0
+        },
+        {
+          "feature": "condition",
+          "effect": 0.0
+        },
+        {
+          "feature": "garage",
+          "effect": 0.0
+        },
+        {
+          "feature": "lot_size_m2",
+          "effect": 0.0
+        }
+      ],
+      "reference_estimate": 293785.0,
+      "interaction_remainder": -5452.0,
+      "model_version": "1.0.0"
+    },
+    "B_old_harbor_apartment": {
+      "estimate": 247344.0,
+      "lower": 184224.0,
+      "upper": 263180.0,
+      "interval_level": 0.8,
+      "price_per_m2": 3637.41,
+      "currency": "USD",
+      "drivers": [
+        {
+          "feature": "size_m2",
+          "effect": -136687.0
+        },
+        {
+          "feature": "neighborhood",
+          "effect": 70663.0
+        },
+        {
+          "feature": "condition",
+          "effect": 35421.0
+        },
+        {
+          "feature": "lot_size_m2",
+          "effect": -25027.0
+        },
+        {
+          "feature": "location",
+          "effect": 15491.0
+        },
+        {
+          "feature": "year_built",
+          "effect": 13091.0
+        },
+        {
+          "feature": "garage",
+          "effect": -10992.0
+        },
+        {
+          "feature": "bathrooms",
+          "effect": -5290.0
+        },
+        {
+          "feature": "bedrooms",
+          "effect": 2459.0
+        },
+        {
+          "feature": "property_type",
+          "effect": 0.0
+        }
+      ],
+      "reference_estimate": 293785.0,
+      "interaction_remainder": -5571.0,
+      "model_version": "1.0.0"
+    },
+    "C_bayview_detached": {
+      "estimate": 723803.0,
+      "lower": 590562.0,
+      "upper": 879754.0,
+      "interval_level": 0.8,
+      "price_per_m2": 3446.68,
+      "currency": "USD",
+      "drivers": [
+        {
+          "feature": "size_m2",
+          "effect": 309565.0
+        },
+        {
+          "feature": "condition",
+          "effect": 86929.0
+        },
+        {
+          "feature": "year_built",
+          "effect": 85454.0
+        },
+        {
+          "feature": "property_type",
+          "effect": 74080.0
+        },
+        {
+          "feature": "location",
+          "effect": -58172.0
+        },
+        {
+          "feature": "lot_size_m2",
+          "effect": 40743.0
+        },
+        {
+          "feature": "neighborhood",
+          "effect": 29687.0
+        },
+        {
+          "feature": "bathrooms",
+          "effect": 21450.0
+        },
+        {
+          "feature": "bedrooms",
+          "effect": 19861.0
+        },
+        {
+          "feature": "garage",
+          "effect": 0.0
+        }
+      ],
+      "reference_estimate": 293785.0,
+      "interaction_remainder": -179580.0,
+      "model_version": "1.0.0"
+    },
+    "D_ironworks_fixer_upper": {
+      "estimate": 116657.0,
+      "lower": 99236.0,
+      "upper": 148298.0,
+      "interval_level": 0.8,
+      "price_per_m2": 833.27,
+      "currency": "USD",
+      "drivers": [
+        {
+          "feature": "neighborhood",
+          "effect": -62770.0
+        },
+        {
+          "feature": "condition",
+          "effect": -39354.0
+        },
+        {
+          "feature": "location",
+          "effect": -26817.0
+        },
+        {
+          "feature": "size_m2",
+          "effect": 20246.0
+        },
+        {
+          "feature": "year_built",
+          "effect": -15219.0
+        },
+        {
+          "feature": "property_type",
+          "effect": 8261.0
+        },
+        {
+          "feature": "bathrooms",
+          "effect": -2036.0
+        },
+        {
+          "feature": "lot_size_m2",
+          "effect": 1852.0
+        },
+        {
+          "feature": "garage",
+          "effect": 6.0
+        },
+        {
+          "feature": "bedrooms",
+          "effect": 0.0
+        }
+      ],
+      "reference_estimate": 293785.0,
+      "interaction_remainder": -61298.0,
+      "model_version": "1.0.0"
+    }
+  },
+  "comps": {
+    "A_riverside_townhouse": {
+      "comps": [
+        {
+          "listing_id": "HV-01208",
+          "neighborhood": "Riverside",
+          "property_type": "townhouse",
+          "size_m2": 130.0,
+          "bedrooms": 4,
+          "year_built": 1991,
+          "condition": "good",
+          "price": 328800.0,
+          "price_per_m2": 2529.230769230769,
+          "distance_km": 0.39055404771247404,
+          "size_adjusted_value": 303507.6923076923
+        },
+        {
+          "listing_id": "HV-02862",
+          "neighborhood": "Riverside",
+          "property_type": "townhouse",
+          "size_m2": 112.0,
+          "bedrooms": 2,
+          "year_built": 2002,
+          "condition": "good",
+          "price": 284500.0,
+          "price_per_m2": 2540.1785714285716,
+          "distance_km": 0.7442886109073915,
+          "size_adjusted_value": 304821.4285714286
+        },
+        {
+          "listing_id": "HV-01890",
+          "neighborhood": "Riverside",
+          "property_type": "townhouse",
+          "size_m2": 133.0,
+          "bedrooms": 3,
+          "year_built": 2000,
+          "condition": "good",
+          "price": 296200.0,
+          "price_per_m2": 2227.0676691729323,
+          "distance_km": 1.0347643916141136,
+          "size_adjusted_value": 267248.1203007519
+        },
+        {
+          "listing_id": "HV-01027",
+          "neighborhood": "Riverside",
+          "property_type": "townhouse",
+          "size_m2": 117.0,
+          "bedrooms": 3,
+          "year_built": 2010,
+          "condition": "very_good",
+          "price": 300300.0,
+          "price_per_m2": 2566.6666666666665,
+          "distance_km": 0.9850062524376345,
+          "size_adjusted_value": 308000.0
+        },
+        {
+          "listing_id": "HV-01605",
+          "neighborhood": "Riverside",
+          "property_type": "townhouse",
+          "size_m2": 127.0,
+          "bedrooms": 3,
+          "year_built": 2007,
+          "condition": "excellent",
+          "price": 433300.0,
+          "price_per_m2": 3411.8110236220473,
+          "distance_km": 0.48831544495859036,
+          "size_adjusted_value": 409417.3228346457
+        }
+      ],
+      "comps_value": 317510.0
+    },
+    "B_old_harbor_apartment": {
+      "comps": [
+        {
+          "listing_id": "HV-01706",
+          "neighborhood": "Old Harbor",
+          "property_type": "apartment",
+          "size_m2": 76.0,
+          "bedrooms": 3,
+          "year_built": 1932,
+          "condition": "good",
+          "price": 239600.0,
+          "price_per_m2": 3152.6315789473683,
+          "distance_km": 0.6835527385001585,
+          "size_adjusted_value": 214378.94736842104
+        },
+        {
+          "listing_id": "HV-01948",
+          "neighborhood": "Old Harbor",
+          "property_type": "apartment",
+          "size_m2": 69.0,
+          "bedrooms": 1,
+          "year_built": 1942,
+          "condition": "fair",
+          "price": 183600.0,
+          "price_per_m2": 2660.8695652173915,
+          "distance_km": 0.28938430379558244,
+          "size_adjusted_value": 180939.13043478262
+        },
+        {
+          "listing_id": "HV-03259",
+          "neighborhood": "Old Harbor",
+          "property_type": "apartment",
+          "size_m2": 66.0,
+          "bedrooms": 3,
+          "year_built": 1951,
+          "condition": "good",
+          "price": 183600.0,
+          "price_per_m2": 2781.818181818182,
+          "distance_km": 0.6818319302673728,
+          "size_adjusted_value": 189163.63636363638
+        },
+        {
+          "listing_id": "HV-01641",
+          "neighborhood": "Old Harbor",
+          "property_type": "apartment",
+          "size_m2": 69.0,
+          "bedrooms": 2,
+          "year_built": 1965,
+          "condition": "good",
+          "price": 238900.0,
+          "price_per_m2": 3462.31884057971,
+          "distance_km": 0.1704263486303063,
+          "size_adjusted_value": 235437.6811594203
+        },
+        {
+          "listing_id": "HV-03178",
+          "neighborhood": "Old Harbor",
+          "property_type": "apartment",
+          "size_m2": 74.0,
+          "bedrooms": 1,
+          "year_built": 1960,
+          "condition": "good",
+          "price": 206600.0,
+          "price_per_m2": 2791.891891891892,
+          "distance_km": 0.511801536210206,
+          "size_adjusted_value": 189848.64864864867
+        }
+      ],
+      "comps_value": 201917.0
+    },
+    "C_bayview_detached": {
+      "comps": [
+        {
+          "listing_id": "HV-01594",
+          "neighborhood": "Bayview",
+          "property_type": "detached",
+          "size_m2": 181.0,
+          "bedrooms": 5,
+          "year_built": 2026,
+          "condition": "good",
+          "price": 449200.0,
+          "price_per_m2": 2481.767955801105,
+          "distance_km": 0.4625137151064707,
+          "size_adjusted_value": 521171.27071823203
+        },
+        {
+          "listing_id": "HV-00405",
+          "neighborhood": "Bayview",
+          "property_type": "detached",
+          "size_m2": 163.0,
+          "bedrooms": 5,
+          "year_built": 2024,
+          "condition": "very_good",
+          "price": 584800.0,
+          "price_per_m2": 3587.730061349693,
+          "distance_km": 0.9451267525644037,
+          "size_adjusted_value": 753423.3128834355
+        },
+        {
+          "listing_id": "HV-01415",
+          "neighborhood": "Bayview",
+          "property_type": "detached",
+          "size_m2": 172.0,
+          "bedrooms": 5,
+          "year_built": 2026,
+          "condition": "very_good",
+          "price": 562900.0,
+          "price_per_m2": 3272.6744186046512,
+          "distance_km": 1.5418890972247823,
+          "size_adjusted_value": 687261.6279069767
+        },
+        {
+          "listing_id": "HV-02942",
+          "neighborhood": "Bayview",
+          "property_type": "detached",
+          "size_m2": 139.0,
+          "bedrooms": 3,
+          "year_built": 2026,
+          "condition": "very_good",
+          "price": 430200.0,
+          "price_per_m2": 3094.9640287769785,
+          "distance_km": 0.6396396172861301,
+          "size_adjusted_value": 649942.4460431655
+        },
+        {
+          "listing_id": "HV-02274",
+          "neighborhood": "Bayview",
+          "property_type": "detached",
+          "size_m2": 163.0,
+          "bedrooms": 4,
+          "year_built": 2017,
+          "condition": "good",
+          "price": 361900.0,
+          "price_per_m2": 2220.245398773006,
+          "distance_km": 1.303772234817976,
+          "size_adjusted_value": 466251.53374233126
+        }
+      ],
+      "comps_value": 614750.0
+    },
+    "D_ironworks_fixer_upper": {
+      "comps": [
+        {
+          "listing_id": "HV-02959",
+          "neighborhood": "Ironworks",
+          "property_type": "detached",
+          "size_m2": 117.0,
+          "bedrooms": 3,
+          "year_built": 1956,
+          "condition": "poor",
+          "price": 80000.0,
+          "price_per_m2": 683.7606837606837,
+          "distance_km": 0.7161790935146443,
+          "size_adjusted_value": 95726.49572649572
+        },
+        {
+          "listing_id": "HV-03295",
+          "neighborhood": "Ironworks",
+          "property_type": "detached",
+          "size_m2": 142.0,
+          "bedrooms": 4,
+          "year_built": 1968,
+          "condition": "fair",
+          "price": 162600.0,
+          "price_per_m2": 1145.0704225352113,
+          "distance_km": 1.081798382158313,
+          "size_adjusted_value": 160309.85915492958
+        },
+        {
+          "listing_id": "HV-01949",
+          "neighborhood": "Ironworks",
+          "property_type": "detached",
+          "size_m2": 151.0,
+          "bedrooms": 4,
+          "year_built": 1932,
+          "condition": "fair",
+          "price": 180700.0,
+          "price_per_m2": 1196.6887417218543,
+          "distance_km": 0.8524526362332607,
+          "size_adjusted_value": 167536.4238410596
+        },
+        {
+          "listing_id": "HV-01637",
+          "neighborhood": "Ironworks",
+          "property_type": "detached",
+          "size_m2": 155.0,
+          "bedrooms": 4,
+          "year_built": 1968,
+          "condition": "poor",
+          "price": 131100.0,
+          "price_per_m2": 845.8064516129032,
+          "distance_km": 1.428291183586879,
+          "size_adjusted_value": 118412.90322580644
+        },
+        {
+          "listing_id": "HV-03337",
+          "neighborhood": "Ironworks",
+          "property_type": "detached",
+          "size_m2": 118.0,
+          "bedrooms": 3,
+          "year_built": 1936,
+          "condition": "good",
+          "price": 122000.0,
+          "price_per_m2": 1033.8983050847457,
+          "distance_km": 0.6989538132543778,
+          "size_adjusted_value": 144745.7627118644
+        }
+      ],
+      "comps_value": 134007.0
+    }
+  },
+  "validation_example": {
+    "status_code": 422,
+    "detail": "Input should be greater than 15"
+  },
+  "metrics": {
+    "n_rows": 4000,
+    "cv_baseline": {
+      "folds": [
+        {
+          "MAE": 22209.024961961422,
+          "MAPE": 8.689321382087606,
+          "MedAPE": 7.1884555380842015,
+          "R2": 0.9597543769689723
+        },
+        {
+          "MAE": 23282.460310148952,
+          "MAPE": 9.251928834987835,
+          "MedAPE": 7.925007569935488,
+          "R2": 0.9571170646870909
+        },
+        {
+          "MAE": 22247.720353094748,
+          "MAPE": 8.965453357274363,
+          "MedAPE": 7.611140392010654,
+          "R2": 0.9636340479993241
+        },
+        {
+          "MAE": 21856.520018536085,
+          "MAPE": 8.786268765261534,
+          "MedAPE": 6.923539837829884,
+          "R2": 0.9556647397431537
+        },
+        {
+          "MAE": 21684.55921365616,
+          "MAPE": 8.551542315879894,
+          "MedAPE": 7.0199329371542465,
+          "R2": 0.9530631566376977
+        }
+      ],
+      "mean": {
+        "MAE": 22256.056971479476,
+        "MAPE": 8.848902931098246,
+        "MedAPE": 7.333615255002894,
+        "R2": 0.9578466772072478
+      },
+      "std": {
+        "MAE": 620.8914532190012,
+        "MAPE": 0.2710288388924634,
+        "MedAPE": 0.42260941173527533,
+        "R2": 0.004040675489072249
+      }
+    },
+    "cv_gbm": {
+      "folds": [
+        {
+          "MAE": 22291.98319979282,
+          "MAPE": 8.597554719766693,
+          "MedAPE": 7.5986178933275665,
+          "R2": 0.9588177255088456
+        },
+        {
+          "MAE": 22533.63830892128,
+          "MAPE": 8.74804191187421,
+          "MedAPE": 7.363275608102176,
+          "R2": 0.9604252685405488
+        },
+        {
+          "MAE": 21769.42916260897,
+          "MAPE": 8.607811727071152,
+          "MedAPE": 7.308341942043977,
+          "R2": 0.9637277856833939
+        },
+        {
+          "MAE": 20958.23438709628,
+          "MAPE": 8.307221890488451,
+          "MedAPE": 6.8143707651040994,
+          "R2": 0.961714924064778
+        },
+        {
+          "MAE": 20520.790603861424,
+          "MAPE": 8.103697781912494,
+          "MedAPE": 6.760881194584706,
+          "R2": 0.9613197399935494
+        }
+      ],
+      "mean": {
+        "MAE": 21614.815132456155,
+        "MAPE": 8.4728656062226,
+        "MedAPE": 7.169097480632504,
+        "R2": 0.9612010887582232
+      },
+      "std": {
+        "MAE": 859.460014150496,
+        "MAPE": 0.26134390792049506,
+        "MedAPE": 0.36539483064466155,
+        "R2": 0.0017989315980749493
+      }
+    },
+    "holdout_baseline": {
+      "MAE": 22209.02496196136,
+      "MAPE": 8.689321382087616,
+      "MedAPE": 7.188455538084226,
+      "R2": 0.9597543769689735
+    },
+    "holdout_gbm": {
+      "MAE": 22291.98319979282,
+      "MAPE": 8.597554719766695,
+      "MedAPE": 7.5986178933275665,
+      "R2": 0.9588177255088456
+    },
+    "holdout_interval_raw": {
+      "coverage": 0.6975,
+      "mean_width_pct": 24.256336374694378
+    },
+    "holdout_interval": {
+      "coverage": 0.7825,
+      "mean_width_pct": 28.894067506474403,
+      "nominal": 0.8
+    },
+    "conformal_q_log": 0.02291174687566766,
+    "n_test": 800
+  },
+  "permutation_importance": [
+    {
+      "feature": "size_m2",
+      "mae_increase": 90698.0062263318,
+      "std": 555.1401694372815
+    },
+    {
+      "feature": "neighborhood",
+      "mae_increase": 53006.96425801645,
+      "std": 1377.080589882924
+    },
+    {
+      "feature": "condition",
+      "mae_increase": 19631.936339136544,
+      "std": 769.0150108462143
+    },
+    {
+      "feature": "year_built",
+      "mae_increase": 11374.092650723305,
+      "std": 76.11117139873518
+    },
+    {
+      "feature": "lot_size_m2",
+      "mae_increase": 8506.667839031556,
+      "std": 154.33164569666087
+    },
+    {
+      "feature": "lat",
+      "mae_increase": 5996.298533231285,
+      "std": 391.54125886406564
+    },
+    {
+      "feature": "lon",
+      "mae_increase": 4188.69088345752,
+      "std": 380.21295095442014
+    },
+    {
+      "feature": "property_type",
+      "mae_increase": 2419.717649976277,
+      "std": 224.09931746270374
+    },
+    {
+      "feature": "bathrooms",
+      "mae_increase": 1853.3728760002741,
+      "std": 136.06166061553645
+    },
+    {
+      "feature": "garage",
+      "mae_increase": 759.3496682797937,
+      "std": 77.04227828631436
+    },
+    {
+      "feature": "bedrooms",
+      "mae_increase": 442.9140305562978,
+      "std": 159.61392076423795
+    }
+  ]
+}
